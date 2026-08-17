@@ -1,0 +1,1 @@
+Graphic Designer & Web Developer with practical experience creating clean, modern, and user-friendly designs. Skilled in graphic design, UI/UX, HTML, CSS, JavaScript, responsive design, Git, GitHub, and basic React. Experienced in creating digital products, visual content, and professional websites with strong attention to detail.
